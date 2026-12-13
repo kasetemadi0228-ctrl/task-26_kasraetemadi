@@ -107,13 +107,13 @@ body {
     display: flex;
     align-items: center;
     margin-bottom: 20px;
+    
 }
 
 
 .header img {
     width: 42px;
     height: 42px;
-
     object-fit: cover;
 
     border-radius: 50%;
